@@ -1,8 +1,7 @@
 <h1 align="center">Hi, I'm Fawaz Alqalaihi 👋</h1>
 <p align="center"><b>Data Science · Cybersecurity</b> — Bahrain 🇧🇭</p>
 
-Cybersecurity and a Data Analyst. I work where machine learning meets security — anomaly detection, intrusion detection, and turning messy data into decisions. 
-
+I earned my bachelor’s degree in Cybersecurity from Bahrain Polytechnic in 2026. My experience as a Data Analyst Trainee at Bahrain’s Ministry of Finance and National Economy (MOFNE) sparked my interest in data science. I then joined General Assembly’s Data Science cohort to strengthen my skills in data science and machine learning.
 
 ### 🚀 Featured work
 - 🛃 [**Customs Trade Anomaly Detection**](https://github.com/FawazAAQ/Monitoring-and-Detection-of-Anomalies-in-Bahrain-s-Daily-Foreign-Trade) — flags anomalies in Bahrain's daily foreign trade
