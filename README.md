@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Fawaz Alqalaihi 👋</h1>
+<p align="center"><b>Data Science · Cybersecurity</b> — Bahrain 🇧🇭</p>
 
-<!--
-**FawazAAQ/FawazAAQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity graduate from **Bahrain Polytechnic**, now a **Data Analyst Trainee** at Bahrain's **Ministry of Finance and National Economy**. I work where machine learning meets security — anomaly detection, intrusion detection, and turning messy data into decisions. Microsoft Certified: Power Platform Developer Associate.
 
-Here are some ideas to get you started:
+### 🚀 Featured work
+- 🛃 [**Customs Trade Anomaly Detection**](https://github.com/FawazAAQ/Monitoring-and-Detection-of-Anomalies-in-Bahrain-s-Daily-Foreign-Trade) — flags anomalies in Bahrain's daily foreign trade
+- 🏠 [**Bahrain Rental Price Prediction**](https://github.com/FawazAAQ/Bahrain-Real-Estate-Rental-Price-Prediction-Challenge) — predicts monthly rent (BHD), scored on MAE
+- 📈 [**Bahrain's Exports Insight**](https://github.com/FawazAAQ/Bahrain-s-Exports-Insight-Fawaz---Ahmed-) — national export trends 2020–2022 (General Assembly)
+- 🌦️ [**Weather Tracker**](https://github.com/FawazAAQ/Weather-Tracker---Fawaz) — Streamlit app for logging and visualising weather
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools
+`Python` `JavaScript` `SQL` `Pandas` `scikit-learn` `Power BI` `Streamlit` `Kali Linux` `AWS Lambda` `Power Platform`
+
+### 📫 Reach me
+[LinkedIn](https://www.linkedin.com/in/fawaz-alqalaihi-71b96732a) · [GitHub](https://github.com/FawazAAQ)
