@@ -1,7 +1,8 @@
 <h1 align="center">Hi, I'm Fawaz Alqalaihi 👋</h1>
 <p align="center"><b>Data Science · Cybersecurity</b> — Bahrain 🇧🇭</p>
+<p align="center">🌐 <b><a href="https://fawazaaq.github.io">fawazaaq.github.io</a></b> — my portfolio</p>
 
-I earned my bachelor’s degree in Cybersecurity from Bahrain Polytechnic in 2026. My experience as a Data Analyst Trainee at Bahrain’s Ministry of Finance and National Economy (MOFNE) sparked my interest in data science. I then joined General Assembly’s Data Science cohort to strengthen my skills in data science and machine learning.
+Cybersecurity graduate from **Bahrain Polytechnic**, now a **Data Analyst Trainee** at Bahrain's **Ministry of Finance and National Economy**. I work where machine learning meets security — anomaly detection, intrusion detection, and turning messy data into decisions. Microsoft Certified: Power Platform Developer Associate.
 
 ### 🚀 Featured work
 - 🛃 [**Customs Trade Anomaly Detection**](https://github.com/FawazAAQ/Monitoring-and-Detection-of-Anomalies-in-Bahrain-s-Daily-Foreign-Trade) — flags anomalies in Bahrain's daily foreign trade
@@ -13,4 +14,4 @@ I earned my bachelor’s degree in Cybersecurity from Bahrain Polytechnic in 202
 `Python` `JavaScript` `SQL` `Pandas` `scikit-learn` `Power BI` `Streamlit` `Kali Linux` `AWS Lambda` `Power Platform`
 
 ### 📫 Reach me
-[LinkedIn](https://www.linkedin.com/in/fawaz-alqalaihi-71b96732a) · [GitHub](https://github.com/FawazAAQ)
+🌐 [Portfolio](https://fawazaaq.github.io) · [LinkedIn](https://www.linkedin.com/in/fawaz-alqalaihi-71b96732a) · [GitHub](https://github.com/FawazAAQ)
